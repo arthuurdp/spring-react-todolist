@@ -1,5 +1,7 @@
 # Lista de Tarefas
 
+[English](README.en.md) | **Português**
+
 Aplicação completa de lista de tarefas: uma **API RESTful em Node.js** com autenticação **JWT** e um **front-end em React** que consome essa API. Cada usuário cadastra as próprias tarefas, organiza em categorias, marca o que concluiu e acompanha os prazos.
 
 ## Tecnologias
